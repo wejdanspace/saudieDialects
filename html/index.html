@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>معجم اللهجات السعودية - الرئيسية</title>
+<link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container">
+<div class="brand">saudieDialects</div>
+<nav class="main-nav">
+<a href="index.html">الرئيسية</a>
+<a href="about.html">عن المعجم</a>
+<a href="#dialects">اللهجات</a>
+<a href="addword.html">إضافة مصطلح</a>
+<a href="login.html">تسجيل الدخول</a>
+<a href="contact.html">تواصل معنا</a>
+</nav>
+</div>
+</header>
+
+
+<main class="container">
+<h2 class="project-title">معجم اللهجات السعودية</h2>
+ <form id="searchForm" class="search-form">
+    <!--term 
+    يروح في ملف php-->
+
+    <input type="text" id="term" name="term" placeholder="ابحث عن مصطلح" required>
+    <button type="submit">بحث</button>
+  </form>
+
+  <!-- النتيجة بتظهر هنا -->
+  <div id="result"></div>
+
+<!-- مزايا المشروع -->
+<section class="features">
+<h3>مزايا المشروع</h3>
+<ul>
+<li>توثيق اللهجات السعودية في قاعدة بيانات موحّدة.</li>
+<li>إمكانية إضافة مصطلحات من المستخدمين المسجلين.</li>
+<li>بحث سريع ومباشر عن المصطلحات.</li>
+<li>مرجعية للباحثين ومهتمي اللغة.</li>
+</ul>
+</section>
+
+
+
+    <!-- عن المعجم -->
+    <section class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>عن معجم اللهجات السعودية</h2>
+                    <p>يهدف هذا القاموس إلى توثيق وتسهيل فهم الكلمات والتعابير من مختلف اللهجات السعودية. </p>
+                        <p>نحن نعمل على جمع الكلمات من جميع مناطق المملكة وتقديم شرحها بطريقة مبسطة للجميع </p>
+                     <a class="more" href="about.html">المزيد عن المعجم</a>
+                </div>
+                
+                <div class="about-image">
+                    <i class="fas fa-book-open"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <!-- اللهجات السعودية -->
+    <section id="dialects">
+        <div class="container">
+            <h2 class="section-title">اللهجات السعودية</h2>
+            <div class="dialects-grid">
+                <div class="dialect-card">
+                    <div class="dialect-img">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <div class="dialect-content">
+                        <h3>اللهجة النجدية</h3>
+                        <p>لهجة وسط السعودية ومنطقة الرياض</p>
+                    </div>
+                </div>
+                
+                <div class="dialect-card">
+                    <div class="dialect-img">
+                        <i class="fas fa-kaaba"></i>
+                    </div>
+                    <div class="dialect-content">
+                        <h3>اللهجة الحجازية</h3>
+                        <p>لهجة غرب السعودية ومنطقة مكة والمدينة</p>
+                    </div>
+                </div>
+                
+                <div class="dialect-card">
+                    <div class="dialect-img">
+                        <i class="fas fa-palm-tree"></i>
+                    </div>
+                    <div class="dialect-content">
+                        <h3>اللهجة الجنوبية</h3>
+                        <p>لهجة جنوب السعودية ومنطقة عسير وجازان</p>
+                    </div>
+                </div>
+                
+                <div class="dialect-card">
+                    <div class="dialect-img">
+                        <i class="fas fa-camel"></i>
+                    </div>
+                    <div class="dialect-content">
+                        <h3>اللهجة الشمالية</h3>
+                        <p>لهجة شمال السعودية ومنطقة حائل والجوف</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</main>
+
+
+<footer class="site-footer">
+<div class="container">
+<div>© saudieDialects</div>
+<div><a href="contact.html">تواصل معنا</a> | <a href="index.html">الرئيسية</a></div>
+</div>
+</footer>
+
+
+<script src="../JavaScript/main.js"></script>
+</body>
+</html>

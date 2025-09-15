@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إضافة مصطلح</title>
+<link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+<header class="site-header">
+<div class="container">
+<div class="brand">saudieDialects</div>
+<nav class="main-nav">
+<a href="index.html">الرئيسية</a>
+<a href="about.html">عن المعجم</a>
+<a href="dialects.html">اللهجات</a>
+<a href="addword.html">إضافة مصطلح</a>
+<a href="login.html">تسجيل الدخول</a>
+<a href="contact.html">تواصل معنا</a>
+</nav>
+</div>
+</header>
+
+
+<main class="container">
+<h2>إضافة مصطلح جديد</h2>
+
+<!-- نموذج يرسل الى addword.php -->
+ <!--وجدان لا تنسين تضيفين ال max او العدد المسموح-->
+<form method="post" action="addword.php" class="form">
+<label>المصطلح (الكلمة)<br><input name="word" required></label>
+<label>المعنى<br><textarea name="meaning" required></textarea></label>
+<label>
+<select name="dialect_id" required>
+<option value="1">نجد</option>
+<option value="2">حجاز</option>
+<option value="3">جنوب</option>
+<option value="4">شرقية</option>
+</select>
+</label>
+<button type="submit">أرسل</button>
+</form>
+</main>
+
+
+<footer class="site-footer">
+<div class="container">
+<div>© saudieDialects</div>
+<div><a href="contact.html">تواصل معنا</a> | <a href="index.html">الرئيسية</a></div>
+</div>
+</footer>
+</body>
+</html>
